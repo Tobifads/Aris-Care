@@ -10,9 +10,13 @@ const PORT = Number(process.env.PORT || 3001);
 // JSON body parser for contact / callback endpoints
 app.use(express.json({ limit: '256kb' }));
 
+// 4MB cap so the form fits inside Vercel Hobby's 4.5MB request body limit.
+// Local-only deploys can raise this without further changes.
+const MAX_CV_BYTES = 4 * 1024 * 1024;
+
 const upload = multer({
   storage: multer.memoryStorage(),
-  limits: { fileSize: 8 * 1024 * 1024 }
+  limits: { fileSize: MAX_CV_BYTES }
 });
 
 const allowedMimeTypes = new Set([
@@ -325,11 +329,18 @@ if (process.env.NODE_ENV === 'production') {
 
 app.use((error, req, res, next) => {
   if (error instanceof multer.MulterError && error.code === 'LIMIT_FILE_SIZE') {
-    return res.status(400).json({ error: 'CV file size must be 8MB or less.' });
+    return res.status(400).json({ error: 'CV file size must be 4MB or less.' });
   }
   return next(error);
 });
 
-app.listen(PORT, () => {
-  console.log(`Aris Care site API listening on port ${PORT} (default inbox: ${DEFAULT_INBOX})`);
-});
+// Run as a standalone server only when invoked directly (e.g. `node server.js`).
+// When required as a module (e.g. by the Vercel serverless wrapper in /api/index.js),
+// we just export the Express app.
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Aris Care site API listening on port ${PORT} (default inbox: ${DEFAULT_INBOX})`);
+  });
+}
+
+module.exports = app;

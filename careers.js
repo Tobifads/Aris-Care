@@ -150,9 +150,9 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      if (cvFile.size > 8 * 1024 * 1024) {
+      if (cvFile.size > 4 * 1024 * 1024) {
         appBad.style.display = 'block';
-        appBadText.textContent = 'CV file size must be 8MB or less';
+        appBadText.textContent = 'CV file size must be 4MB or less';
         return;
       }
 
