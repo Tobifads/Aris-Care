@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aris Care | Daily Living Care & Temporary Staffing</title>
+    <meta
+      name="description"
+      content="Aris Care provides daily living care services and temporary staffing support."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <!-- Top bar -->
+    <div class="topbar">
+      <div class="container">
+        <div class="topbar-inner">
+          <div>
+            Call us:
+            <a href="tel:+447000000000" id="topCall">+44 7000 000000</a>
+          </div>
+          <div class="topbar-right">
+            <a href="careers.html" id="topCareers">Work for us</a>
+            <button class="btn" id="callbackBtnTop" type="button">Request a callback</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <header>
+      <div class="container">
+        <nav class="nav" aria-label="Primary navigation">
+          <a class="brand" href="#home">
+            <div class="logo" aria-hidden="true">AS</div>
+            <div class="brand-text">
+              <div class="brand-name">Aris Care</div>
+              <div class="brand-sub">Daily Living Care Services</div>
+            </div>
+          </a>
+
+          <div class="links" role="navigation">
+            <a href="services.html#about">About us</a>
+            <div class="dropdown">
+              <span class="dropdown-toggle">Our services ▾</span>
+              <div class="dropdown-menu">
+                <a href="services.html#services">Daily Living Care Services</a>
+                <a href="services.html#services">Temporary Staffing Agency</a>
+              </div>
+            </div>
+            <a href="services.html#stories">Case studies</a>
+            <a href="careers.html">Careers</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <div class="cta">
+            <a class="btn" href="tel:+447000000000">Call</a>
+            <button class="btn primary" id="assessmentBtn" type="button">Book an assessment</button>
+          </div>
+
+          <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+
+        <div class="mobile-panel" id="mobilePanel">
+          <a href="services.html#about">About us</a>
+          <a href="services.html#services">Our services</a>
+          <div class="mobile-submenu">
+            <a href="services.html#services" class="submenu-item">→ Daily Living Care Services</a>
+            <a href="services.html#services" class="submenu-item">→ Temporary Staffing Agency</a>
+          </div>
+          <a href="services.html#stories">Case studies</a>
+          <a href="careers.html">Careers</a>
+          <a href="#contact">Contact</a>
+          <div class="mobile-cta">
+            <a class="btn" href="tel:+447000000000">Call</a>
+            <button class="btn primary" id="assessmentBtnMobile" type="button">Book an assessment</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="home">
+      <div class="container">
+        <!-- Hero -->
+        <section class="hero" aria-label="Hero section">
+          <div class="hero-background">
+            <img src="./images/care-worker-hero.png" alt="Care worker supporting an elderly client outdoors" />
+            <div class="hero-overlay"></div>
+          </div>
+          
+          <div class="hero-wrap">
+            <div class="hero-content">
+              <div class="kicker">
+                <span aria-hidden="true">●</span>
+                Connecting those who care to those who need care
+              </div>
+
+              <h1>Daily living care services with reliable temporary staffing</h1>
+              <p class="lead">
+                We provide daily living care services focused on daily living support, companionship, and practical
+                help at home. We also operate a temporary staffing agency for dependable short-notice and planned
+                shift cover.
+              </p>
+
+              <div class="hero-actions">
+                <button class="btn primary" id="bookAssessmentHero" type="button">Book an assessment</button>
+                <button class="btn" id="downloadBrochureHero" type="button">Download brochure</button>
+              </div>
+
+              <div class="hero-note">
+                Flexible support packages and temporary staffing cover available across our service locations.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section aria-label="Explore details">
+          <div class="card intro-content">
+            <h2>Looking for full service details?</h2>
+            <p class="muted">
+              We moved About us, Our services, Full service details, and Case studies to a separate page to keep this page clean and easy to use.
+            </p>
+            <div class="actions-row">
+              <a class="btn primary" href="services.html">View About & Services</a>
+              <a class="btn" href="services.html#stories">View Case Studies</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Brochure + Careers -->
+        <section id="brochure" aria-label="Brochure">
+          <div class="section-title">
+            <h2>Our Care & Staffing Brochure</h2>
+            <p>Take a closer look at our daily living care services and temporary staffing support</p>
+          </div>
+
+          <div class="two-col">
+            <div class="card pad">
+              <h3>Why Aris Care</h3>
+              <p class="muted">
+                We provide daily living care services for daily living support and a dependable temporary staffing agency
+                for planned and short-notice cover.
+              </p>
+
+              <ul class="bullets" aria-label="Brochure highlights">
+                <li><span class="dot" aria-hidden="true"></span>Daily living care services tailored to daily living needs</li>
+                <li><span class="dot" aria-hidden="true"></span>Temporary staffing cover for short-notice and planned shifts</li>
+                <li><span class="dot" aria-hidden="true"></span>Companionship and practical support delivered with consistency</li>
+                <li><span class="dot" aria-hidden="true"></span>Flexible plans with regular reviews as needs change</li>
+              </ul>
+
+              <div class="actions-row">
+                <button class="btn primary" id="downloadBrochure" type="button">Download brochure</button>
+                <button class="btn" id="requestBrochure" type="button">Request brochure</button>
+              </div>
+
+              <div class="helper">This demo generates a brochure file locally for download.</div>
+            </div>
+
+            <div class="card pad" id="careers">
+              <h3>Work for Us</h3>
+              <p class="muted">
+                At Aris Care, our team is our greatest asset. We are always looking for enthusiastic people, passionate about care 
+                who can bring something new to our team. If this sounds like you, we want to hear from you.
+              </p>
+
+              <ul class="bullets" aria-label="Careers points">
+                <li><span class="dot" aria-hidden="true"></span>Supportive onboarding and comprehensive training</li>
+                <li><span class="dot" aria-hidden="true"></span>Flexible shifts where possible to suit your lifestyle</li>
+                <li><span class="dot" aria-hidden="true"></span>Meaningful work in your local community</li>
+                <li><span class="dot" aria-hidden="true"></span>Career progression opportunities</li>
+              </ul>
+
+              <h4>Staffing Application</h4>
+              <div class="helper">Upload your CV and include relevant experience handling customer or client interactions.</div>
+
+              <div class="alert ok" id="staffOk" role="status">
+                <strong>Submitted.</strong> Your application has been sent to our staffing team.
+              </div>
+              <div class="alert bad" id="staffBad" role="alert">
+                <strong>Fix this:</strong> <span id="staffBadText"></span>
+              </div>
+
+              <form id="staffingForm" novalidate enctype="multipart/form-data">
+                <div class="row">
+                  <div>
+                    <label for="staffName">Full name</label>
+                    <input id="staffName" name="fullName" autocomplete="name" placeholder="Your full name" required />
+                  </div>
+                  <div>
+                    <label for="staffPhone">Phone</label>
+                    <input id="staffPhone" name="phone" autocomplete="tel" placeholder="+44..." required />
+                  </div>
+                </div>
+
+                <div class="row">
+                  <div>
+                    <label for="staffEmail">Email</label>
+                    <input id="staffEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+                  </div>
+                  <div>
+                    <label for="staffRole">Role of interest</label>
+                    <select id="staffRole" name="role" required>
+                      <option value="">Select role</option>
+                      <option>Support Worker</option>
+                      <option>Care Assistant</option>
+                      <option>Temporary Staffing Worker</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="staffExperience">Relevant customer/client interaction experience</label>
+                  <textarea id="staffExperience" name="clientExperience" placeholder="Summarize your experience supporting or interacting with customers/clients" required></textarea>
+                </div>
+
+                <div>
+                  <label for="staffCv">CV upload (PDF, DOC, DOCX)</label>
+                  <input id="staffCv" name="cv" type="file" accept=".pdf,.doc,.docx" required />
+                  <div class="helper">Maximum file size: 8MB</div>
+                </div>
+
+                <button class="btn primary" type="submit">Submit staffing application</button>
+              </form>
+
+              <div class="actions-row">
+                <button class="btn" id="callbackBtnCareers" type="button">Request a callback</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" aria-label="Contact Aris Care">
+          <div class="section-title">
+            <h2>Contact</h2>
+            <p>Request a call back or ask a question</p>
+          </div>
+
+          <div class="two-col">
+            <div class="card pad">
+              <h3>Send a message</h3>
+              <div class="helper">This form validates inputs and shows a confirmation message.</div>
+
+              <div class="alert ok" id="okAlert" role="status">
+                <strong>Sent.</strong> We will contact you soon.
+              </div>
+              <div class="alert bad" id="badAlert" role="alert">
+                <strong>Fix this:</strong> <span id="badText"></span>
+              </div>
+
+              <form id="contactForm" novalidate>
+                <div class="row">
+                  <div>
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" autocomplete="name" placeholder="Your name" required />
+                  </div>
+                  <div>
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" autocomplete="tel" placeholder="+44..." required />
+                  </div>
+                </div>
+
+                <div class="row">
+                  <div>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+                  </div>
+                  <div>
+                    <label for="service">Service needed</label>
+                    <select id="service" name="service">
+                      <option value="">Select a service</option>
+                      <option>Daily Living Care Services</option>
+                      <option>Temporary Staffing Agency</option>
+                      <option>Companionship Support</option>
+                      <option>Daily Living Support</option>
+                      <option>General Support</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" placeholder="Tell us what you need and your preferred times"></textarea>
+                </div>
+
+                <button class="btn primary" type="submit">Send message</button>
+                <div class="helper">We are here to help</div>
+              </form>
+            </div>
+
+            <div class="card pad">
+              <h3>Business details</h3>
+              <p class="muted">
+                Phone:
+                <a class="strong-link" href="tel:+447000000000">+44 7000 000000</a>
+                <br />
+                Email:
+                <a class="strong-link" href="mailto:hello@ariscare.example">hello@ariscare.example</a>
+                <br />
+                Hours: Mon to Sun, 8am to 8pm
+              </p>
+
+              <ul class="bullets" aria-label="Next steps">
+                <li><span class="dot" aria-hidden="true"></span>Free initial chat to understand needs</li>
+                <li><span class="dot" aria-hidden="true"></span>Agree a support plan or staffing requirement</li>
+                <li><span class="dot" aria-hidden="true"></span>Start service with matched support workers or temporary staff</li>
+              </ul>
+
+              <div class="actions-row">
+                <button class="btn" id="callbackBtnContact" type="button">Request a callback</button>
+                <a class="btn" href="#home">Back to top</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          <div class="card footer-card">
+            <div>© <span id="year"></span> Aris Care. All rights reserved.</div>
+            <div class="footer-actions">
+              <a class="btn" href="services.html#about">About</a>
+              <a class="btn" href="services.html#services">Services</a>
+              <a class="btn" href="#contact">Contact</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Callback modal -->
+    <div class="backdrop" id="backdrop" aria-hidden="true">
+      <div class="card modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+          <div>
+            <div id="modalTitle" class="modal-title">Request a callback</div>
+            <div class="helper">We will call you back to discuss your needs.</div>
+          </div>
+          <button class="xbtn" id="closeModal" type="button" aria-label="Close">×</button>
+        </div>
+
+        <div class="alert ok" id="cbOk" role="status">
+          <strong>Submitted.</strong> We will reach out soon.
+        </div>
+        <div class="alert bad" id="cbBad" role="alert">
+          <strong>Fix this:</strong> <span id="cbBadText"></span>
+        </div>
+
+        <form id="callbackForm" novalidate>
+          <div class="row">
+            <div>
+              <label for="cbName">Full name</label>
+              <input id="cbName" name="cbName" autocomplete="name" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="cbPhone">Phone</label>
+              <input id="cbPhone" name="cbPhone" autocomplete="tel" placeholder="+44..." required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="cbTime">Preferred time</label>
+              <select id="cbTime" name="cbTime">
+                <option value="">Select</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+              </select>
+            </div>
+            <div>
+              <label for="cbTopic">Reason</label>
+              <select id="cbTopic" name="cbTopic">
+                <option value="">Select</option>
+                <option>Daily Living Care Services</option>
+                <option>Temporary Staffing Agency</option>
+                <option>Careers</option>
+                <option>General enquiry</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn primary" type="submit">Request callback</button>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="./Main.js"></script>
+  </body>
+</html>

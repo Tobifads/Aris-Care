@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aris Care | About & Services</title>
+    <meta
+      name="description"
+      content="About Aris Care, our services, support areas, and case studies."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <!-- Top bar -->
+    <div class="topbar">
+      <div class="container">
+        <div class="topbar-inner">
+          <div>
+            Call us:
+            <a href="tel:+447000000000" id="topCall">+44 7000 000000</a>
+          </div>
+          <div class="topbar-right">
+            <a href="careers.html" id="topCareers">Work for us</a>
+            <button class="btn" id="callbackBtnTop" type="button">Request a callback</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <header>
+      <div class="container">
+        <nav class="nav" aria-label="Primary navigation">
+          <a class="brand" href="index.html">
+            <div class="logo" aria-hidden="true">AS</div>
+            <div class="brand-text">
+              <div class="brand-name">Aris Care</div>
+              <div class="brand-sub">Daily Living Care Services</div>
+            </div>
+          </a>
+
+          <div class="links" role="navigation">
+            <a href="index.html">Home</a>
+            <a href="#about">About us</a>
+            <div class="dropdown">
+              <span class="dropdown-toggle">Our services ▾</span>
+              <div class="dropdown-menu">
+                <a href="#services" data-service="dailyLiving">Daily Living Care Services</a>
+                <a href="#services" data-service="staffing">Temporary Staffing Agency</a>
+              </div>
+            </div>
+            <a href="#stories">Case studies</a>
+            <a href="careers.html">Careers</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+
+          <div class="cta">
+            <a class="btn" href="tel:+447000000000">Call</a>
+            <button class="btn primary" id="assessmentBtn" type="button">Book an assessment</button>
+          </div>
+
+          <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+
+        <div class="mobile-panel" id="mobilePanel">
+          <a href="index.html">Home</a>
+          <a href="#about">About us</a>
+          <a href="#services">Our services</a>
+          <div class="mobile-submenu">
+            <a href="#services" class="submenu-item">→ Daily Living Care Services</a>
+            <a href="#services" class="submenu-item">→ Temporary Staffing Agency</a>
+          </div>
+          <a href="#stories">Case studies</a>
+          <a href="careers.html">Careers</a>
+          <a href="index.html#contact">Contact</a>
+          <div class="mobile-cta">
+            <a class="btn" href="tel:+447000000000">Call</a>
+            <button class="btn primary" id="assessmentBtnMobile" type="button">Book an assessment</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="home">
+      <div class="container">
+        <!-- About Us section -->
+        <section id="about" aria-label="About Aris Care">
+          <div class="section-title">
+            <h2>About Aris Care</h2>
+            <p>Practical, person-centred daily living support</p>
+          </div>
+
+          <div class="card intro-content">
+            <h3>An introduction to Aris Care</h3>
+            <p class="muted">
+              Aris Care provides daily living care services designed to support safe, independent living at home.
+              We focus on practical day-to-day assistance, companionship, and respectful support tailored to each person.
+            </p>
+            <p class="muted">
+              Alongside direct support, our temporary staffing agency helps care teams maintain continuity with dependable
+              cover for planned leave and short-notice gaps.
+            </p>
+          </div>
+
+          <details class="disclosure card">
+            <summary>
+              <span class="disclosure-title">Our Mission and Values</span>
+              <span class="disclosure-note">Show details</span>
+            </summary>
+            <div class="disclosure-body">
+              <p class="muted">Aris Care's mission is simple</p>
+              <div class="grid-3">
+                <div class="card value-card">
+                  <div class="value-icon">💬</div>
+                  <h4>Straightforward</h4>
+                  <p>We have honest conversations about real issues in order to make a difference. We keep things simple and easy to understand.</p>
+                </div>
+
+                <div class="card value-card">
+                  <div class="value-icon">✓</div>
+                  <h4>Accountable</h4>
+                  <p>We take responsibility and pride in making a positive difference to your quality of life.</p>
+                </div>
+
+                <div class="card value-card">
+                  <div class="value-icon">💭</div>
+                  <h4>Honest</h4>
+                  <p>Each person has a voice, a responsibility to use it, a right to be listened to and to receive a response.</p>
+                </div>
+
+                <div class="card value-card">
+                  <div class="value-icon">⏰</div>
+                  <h4>Reliable</h4>
+                  <p>We keep our promises by doing what we said we'd do, when we said we'd do it.</p>
+                </div>
+
+                <div class="card value-card">
+                  <div class="value-icon">❤️</div>
+                  <h4>Respectful</h4>
+                  <p>We care, show kindness for all and encourage the sharing of different perspectives and ideas.</p>
+                </div>
+
+                <div class="card value-card">
+                  <div class="value-icon">🌟</div>
+                  <h4>Compassionate</h4>
+                  <p>We only select care workers who are warm, kind, patient and will show the level of care we'd give our own family.</p>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- Services -->
+        <section id="services" aria-label="Services">
+          <div class="section-title">
+            <h2>Our services</h2>
+            <p>Focused on what we currently offer</p>
+          </div>
+
+          <div class="service-tabs" role="tablist" aria-label="Service selection">
+            <button class="tab active" data-tab="dailyLiving" role="tab" aria-selected="true">Daily Living Care Services</button>
+            <button class="tab" data-tab="staffing" role="tab" aria-selected="false">Temporary Staffing Agency</button>
+          </div>
+
+          <div class="card service-panel" id="servicePanel"></div>
+
+          <details class="disclosure card">
+            <summary>
+              <span class="disclosure-title">Full Service Details</span>
+              <span class="disclosure-note">Show details</span>
+            </summary>
+            <div class="disclosure-body">
+              <div class="section-subtitle">
+                <h3>What we offer today</h3>
+                <p class="muted">Daily living support for individuals plus flexible staffing cover for providers</p>
+              </div>
+
+              <div class="grid-3" aria-label="Service types">
+                <div class="card tile">
+                  <div class="service-media">
+                    <img src="./images/personal-care.jpg" alt="Personal care support" onerror="this.style.display='none'" />
+                    <div class="placeholder">Add Image</div>
+                    <div class="tag">Daily support</div>
+                  </div>
+                  <h3>Daily Living Support</h3>
+                  <p>Practical help with routines including personal care assistance, meal preparation, and light home tasks.</p>
+                </div>
+
+                <div class="card tile">
+                  <div class="service-media">
+                    <img src="./images/companionship.jpg" alt="Companionship support" onerror="this.style.display='none'" />
+                    <div class="placeholder">Add Image</div>
+                    <div class="tag">Companionship</div>
+                  </div>
+                  <h3>Companionship</h3>
+                  <p>Working in conjunction with others to make sure you can get out and about, in any way that makes you happy.</p>
+                </div>
+
+                <div class="card tile">
+                  <div class="service-media">
+                    <img src="./images/medication.jpg" alt="Medication reminders" onerror="this.style.display='none'" />
+                    <div class="placeholder">Add Image</div>
+                    <div class="tag">Medication reminders</div>
+                  </div>
+                  <h3>Medication Reminders</h3>
+                  <p>Non-clinical prompts and routine support to help people stay on track with their prescribed medication schedule.</p>
+                </div>
+              </div>
+
+              <div class="spacer"></div>
+
+              <div class="grid-3">
+                <div class="card tile">
+                  <div class="service-media">
+                    <img src="./images/meals.jpg" alt="Meal support" onerror="this.style.display='none'" />
+                    <div class="placeholder">Add Image</div>
+                    <div class="tag">Meal preparation</div>
+                  </div>
+                  <h3>Meal Preparation</h3>
+                  <p>Helping you eat well. Our care workers will help you prepare your own meals, from light snacks to cooked dinners.</p>
+                </div>
+
+                <div class="card tile">
+                  <div class="service-media">
+                    <img src="./images/overnight.jpg" alt="Temporary staffing support" onerror="this.style.display='none'" />
+                    <div class="placeholder">Add Image</div>
+                    <div class="tag">Temporary staffing</div>
+                  </div>
+                  <h3>Temporary Staffing Cover</h3>
+                  <p>Short-notice and planned shift cover to help care teams stay safe, consistent, and fully supported.</p>
+                </div>
+
+                <div class="card tile">
+                  <div class="service-media">
+                    <img src="./images/housekeeping.jpg" alt="Domestic support" onerror="this.style.display='none'" />
+                    <div class="placeholder">Add Image</div>
+                    <div class="tag">Domestic support</div>
+                  </div>
+                  <h3>Domestic Support</h3>
+                  <p>Help around the house. Support to keep your home as you like it, including cleaning, washing, ironing and changing beds.</p>
+                </div>
+              </div>
+
+              <div class="spacer"></div>
+
+              <div class="section-subtitle">
+                <h3>Temporary Staffing Agency Support</h3>
+                <p class="muted">Reliable professionals when your rota needs cover</p>
+              </div>
+
+              <div class="grid-2">
+                <div class="card specialty-service">
+                  <h3>Emergency Shift Cover</h3>
+                  <p class="muted">
+                    Fast response when a shift opens unexpectedly, helping your service continue with minimal disruption.
+                  </p>
+                </div>
+
+                <div class="card specialty-service">
+                  <h3>Planned Leave Cover</h3>
+                  <p class="muted">
+                    Flexible staffing for holidays, sickness, and planned absences so your rota remains stable.
+                  </p>
+                </div>
+
+                <div class="card specialty-service">
+                  <h3>Consistent Staff Matching</h3>
+                  <p class="muted">
+                    We focus on assigning dependable, compassionate staff who fit the needs of your clients and team.
+                  </p>
+                </div>
+
+                <div class="card specialty-service">
+                  <h3>Fast, Compliant Onboarding</h3>
+                  <p class="muted">
+                    Vetted temporary workers ready for placement, helping you maintain continuity without lowering standards.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- What to Expect -->
+        <section id="expect" aria-label="What to expect">
+          <details class="disclosure card section-inline">
+            <summary>
+              <span class="section-inline-main">
+                <span class="section-inline-title">What to Expect</span>
+                <span class="section-inline-subtitle">What to expect from Aris Care</span>
+              </span>
+              <span class="section-inline-action">
+                <span class="disclosure-title">Our 6-Step Process</span>
+                <span class="disclosure-note">Show details</span>
+              </span>
+            </summary>
+            <div class="disclosure-body">
+              <div class="grid-2">
+                <div class="card process-step">
+                  <div class="step-number">1</div>
+                  <h3>Request a Call Back</h3>
+                  <p class="muted">
+                    A member of your local Aris Care team will call to learn more about you and your circumstances, then arrange an assessment at a time that suits you.
+                  </p>
+                </div>
+
+                <div class="card process-step">
+                  <div class="step-number">2</div>
+                  <h3>Assessment</h3>
+                  <p class="muted">
+                    An experienced member of your local team will come to your home to get to know you and understand your lifestyle goals and care needs.
+                  </p>
+                </div>
+
+                <div class="card process-step">
+                  <div class="step-number">3</div>
+                  <h3>Care Plan</h3>
+                  <p class="muted">
+                    We will create your unique care plan in partnership with you and your family to ensure it addresses your needs, goals and preferences.
+                  </p>
+                </div>
+
+                <div class="card process-step">
+                  <div class="step-number">4</div>
+                  <h3>Care Team</h3>
+                  <p class="muted">
+                    A small team of professional, fully vetted care workers are selected specifically for your needs, taking into account your personality and preferences.
+                  </p>
+                </div>
+
+                <div class="card process-step">
+                  <div class="step-number">5</div>
+                  <h3>Choice and Control</h3>
+                  <p class="muted">
+                    Your team will take the lead from you. Your feedback lets you direct how you will be supported, giving you true choice and control.
+                  </p>
+                </div>
+
+                <div class="card process-step">
+                  <div class="step-number">6</div>
+                  <h3>Ongoing Support</h3>
+                  <p class="muted">
+                    We provide 24-hour emergency telephone support and regular reviews to ensure your care continues to meet your changing needs.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section id="why-choose" aria-label="Why choose us">
+          <details class="disclosure card section-inline">
+            <summary>
+              <span class="section-inline-main">
+                <span class="section-inline-title">Why Choose Aris Care</span>
+                <span class="section-inline-subtitle">Choosing a care provider is a big decision</span>
+                <span class="section-inline-copy">To help you with this we've outlined some of the reasons we think Aris Care is a great choice for you and your family.</span>
+              </span>
+              <span class="section-inline-action">
+                <span class="disclosure-title">Why families and providers choose us</span>
+                <span class="disclosure-note">Show details</span>
+              </span>
+            </summary>
+            <div class="disclosure-body">
+              <ul class="bullets" aria-label="Why choose us">
+                <li><span class="dot" aria-hidden="true"></span>Our person-centred approach that focuses on your individual needs, goals and preferences</li>
+                <li><span class="dot" aria-hidden="true"></span>Our enabling style that respects and extends your capabilities</li>
+                <li><span class="dot" aria-hidden="true"></span>Our emphasis on partnership – you'll be involved in designing your care every step of the way</li>
+                <li><span class="dot" aria-hidden="true"></span>We offer you true choice and control – your care is directed by you</li>
+                <li><span class="dot" aria-hidden="true"></span>Exceptionally responsive services driven by the latest home care technology</li>
+                <li><span class="dot" aria-hidden="true"></span>24-hour emergency telephone support for complete peace of mind</li>
+                <li><span class="dot" aria-hidden="true"></span>Highly skilled, well trained care professionals who you can have complete confidence in</li>
+                <li><span class="dot" aria-hidden="true"></span>Our unwavering focus on quality and client satisfaction</li>
+                <li><span class="dot" aria-hidden="true"></span>Consistent, familiar care workers selected to match your needs and personality</li>
+              </ul>
+            </div>
+          </details>
+        </section>
+
+        <!-- Support Areas -->
+        <section id="conditions" aria-label="Support areas we cover">
+          <details class="disclosure card section-inline">
+            <summary>
+              <span class="section-inline-main">
+                <span class="section-inline-title">Support Areas</span>
+                <span class="section-inline-subtitle">How we help day to day</span>
+                <span class="section-inline-copy">Our daily living care services are built around practical support and wellbeing. We commonly help with:</span>
+              </span>
+              <span class="section-inline-action">
+                <span class="disclosure-title">View all support areas</span>
+                <span class="disclosure-note">Show details</span>
+              </span>
+            </summary>
+            <div class="disclosure-body">
+              <div class="conditions-grid">
+                <div class="condition-item">
+                  <span class="condition-icon">🧍</span>
+                  <span>Daily routines</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">🤝</span>
+                  <span>Companionship</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">🦽</span>
+                  <span>Mobility assistance</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">🍽️</span>
+                  <span>Meal preparation</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">💊</span>
+                  <span>Medication reminders</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">🧹</span>
+                  <span>Light housekeeping</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">🛒</span>
+                  <span>Shopping and errands</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">🚗</span>
+                  <span>Social visits and appointments</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">👨‍👩‍👧</span>
+                  <span>Family support check-ins</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">📅</span>
+                  <span>Temporary shift cover</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">🌙</span>
+                  <span>Evening and weekend support</span>
+                </div>
+                <div class="condition-item">
+                  <span class="condition-icon">📞</span>
+                  <span>Regular wellbeing check-ins</span>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- Case studies -->
+        <section id="stories" aria-label="Case studies">
+          <details class="disclosure card section-inline">
+            <summary>
+              <span class="section-inline-main">
+                <span class="section-inline-title">Our Case Studies</span>
+                <span class="section-inline-subtitle">Stories from our customers</span>
+              </span>
+              <span class="section-inline-action">
+                <span class="disclosure-title">Read Case Studies</span>
+                <span class="disclosure-note">Show details</span>
+              </span>
+            </summary>
+            <div class="disclosure-body">
+              <div class="grid-3">
+                <div class="card story">
+                  <h3>Urgent rota support</h3>
+                  <p>A local provider needed same-day cover, and our temporary staffing team filled shifts quickly to keep support uninterrupted.</p>
+                  <div class="meta">Read more</div>
+                </div>
+
+                <div class="card story">
+                  <h3>Living well at home</h3>
+                  <p>Consistent companionship and daily living support helped one client stay independent and confident in their own home.</p>
+                  <div class="meta">Read more</div>
+                </div>
+
+                <div class="card story">
+                  <h3>Support for family</h3>
+                  <p>Planned respite visits gave family carers predictable breaks while their loved one received steady, respectful support.</p>
+                  <div class="meta">Read more</div>
+                </div>
+
+                <div class="card story">
+                  <h3>Reliable routine care</h3>
+                  <p>Daily check-ins, meal preparation, and medication reminders created a stable routine and improved day-to-day wellbeing.</p>
+                  <div class="meta">Read more</div>
+                </div>
+
+                <div class="card story">
+                  <h3>Busy period coverage</h3>
+                  <p>During peak demand, temporary workers were placed quickly so the team could maintain service quality across all shifts.</p>
+                  <div class="meta">Read more</div>
+                </div>
+
+                <div class="card story">
+                  <h3>Smooth service start</h3>
+                  <p>A new client began with companionship and practical home support, then scaled hours as needs changed over time.</p>
+                  <div class="meta">Read more</div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <div class="actions-row">
+            <button class="btn" id="callbackBtnStories" type="button">Request a callback</button>
+            <a class="btn primary" href="index.html#contact">Talk to us</a>
+          </div>
+        </section>
+
+        <section aria-label="Next steps">
+          <div class="card pad">
+            <h3>Need to apply or contact our team?</h3>
+            <p class="muted">For staffing applications, brochure requests, or direct contact, continue to our home page.</p>
+            <div class="actions-row">
+              <a class="btn primary" href="careers.html">Work for us</a>
+              <a class="btn" href="index.html#contact">Contact us</a>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          <div class="card footer-card">
+            <div>© <span id="year"></span> Aris Care. All rights reserved.</div>
+            <div class="footer-actions">
+              <a class="btn" href="index.html">Home</a>
+              <a class="btn" href="#about">About</a>
+              <a class="btn" href="#services">Services</a>
+              <a class="btn" href="index.html#contact">Contact</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Callback modal -->
+    <div class="backdrop" id="backdrop" aria-hidden="true">
+      <div class="card modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+          <div>
+            <div id="modalTitle" class="modal-title">Request a callback</div>
+            <div class="helper">We will call you back to discuss your needs.</div>
+          </div>
+          <button class="xbtn" id="closeModal" type="button" aria-label="Close">×</button>
+        </div>
+
+        <div class="alert ok" id="cbOk" role="status">
+          <strong>Submitted.</strong> We will reach out soon.
+        </div>
+        <div class="alert bad" id="cbBad" role="alert">
+          <strong>Fix this:</strong> <span id="cbBadText"></span>
+        </div>
+
+        <form id="callbackForm" novalidate>
+          <div class="row">
+            <div>
+              <label for="cbName">Full name</label>
+              <input id="cbName" name="cbName" autocomplete="name" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="cbPhone">Phone</label>
+              <input id="cbPhone" name="cbPhone" autocomplete="tel" placeholder="+44..." required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="cbTime">Preferred time</label>
+              <select id="cbTime" name="cbTime">
+                <option value="">Select</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+              </select>
+            </div>
+            <div>
+              <label for="cbTopic">Reason</label>
+              <select id="cbTopic" name="cbTopic">
+                <option value="">Select</option>
+                <option>Daily Living Care Services</option>
+                <option>Temporary Staffing Agency</option>
+                <option>Careers</option>
+                <option>General enquiry</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn primary" type="submit">Request callback</button>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="./Main.js"></script>
+  </body>
+</html>

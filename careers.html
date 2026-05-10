@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Careers - Join Our Team | Aris Care</title>
+    <meta
+      name="description"
+      content="Join the Aris Care team. Send us your details and CV and we'll be in touch."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <!-- Top bar -->
+    <div class="topbar">
+      <div class="container">
+        <div class="topbar-inner">
+          <div>
+            Call us:
+            <a href="tel:+447000000000" id="topCall">+44 7000 000000</a>
+          </div>
+          <div class="topbar-right">
+            <a href="index.html">Home</a>
+            <button class="btn" id="callbackBtnTop" type="button">Request a callback</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <header>
+      <div class="container">
+        <nav class="nav" aria-label="Primary navigation">
+          <a class="brand" href="index.html">
+            <div class="logo" aria-hidden="true">AS</div>
+            <div class="brand-text">
+              <div class="brand-name">Aris Care</div>
+              <div class="brand-sub">Daily Living Care Services</div>
+            </div>
+          </a>
+
+          <div class="links" role="navigation">
+            <a href="services.html#about">About us</a>
+            <div class="dropdown">
+              <span class="dropdown-toggle">Our services ▾</span>
+              <div class="dropdown-menu">
+                <a href="services.html#services">Daily Living Care Services</a>
+                <a href="services.html#services">Temporary Staffing Agency</a>
+              </div>
+            </div>
+            <a href="index.html#stories">Case studies</a>
+            <a href="careers.html" class="active">Careers</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+
+          <div class="cta">
+            <a class="btn" href="tel:+447000000000">Call</a>
+          </div>
+
+          <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+
+        <div class="mobile-panel" id="mobilePanel">
+          <a href="services.html#about">About us</a>
+          <a href="services.html#services">Our services</a>
+          <a href="index.html#stories">Case studies</a>
+          <a href="careers.html">Careers</a>
+          <a href="index.html#contact">Contact</a>
+          <div class="mobile-cta">
+            <a class="btn" href="tel:+447000000000">Call</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="careers-page">
+      <div class="container">
+        <!-- Page Hero -->
+        <section class="page-hero" aria-label="Careers hero">
+          <div class="page-hero-content">
+            <div class="kicker">
+              <span aria-hidden="true">●</span>
+              We'd love to hear from you
+            </div>
+            <h1>Join Our Team</h1>
+            <p class="lead">
+              Send us your details and CV below. We'll review your application and get back to you within 48 hours.
+            </p>
+          </div>
+        </section>
+
+        <!-- Application Form -->
+        <section id="apply" aria-label="Apply now">
+          <div class="card application-form-card">
+            <h3>Your Details</h3>
+
+            <div class="alert ok" id="appOk" role="status">
+              <strong>Application Submitted!</strong> We'll review your details and contact you soon.
+            </div>
+            <div class="alert bad" id="appBad" role="alert">
+              <strong>Please fix the following:</strong> <span id="appBadText"></span>
+            </div>
+
+            <form id="applicationForm" novalidate enctype="multipart/form-data">
+              <div class="row">
+                <div>
+                  <label for="appName">Full Name *</label>
+                  <input id="appName" name="appName" autocomplete="name" placeholder="Your full name" required />
+                </div>
+                <div>
+                  <label for="appEmail">Email Address *</label>
+                  <input id="appEmail" name="appEmail" type="email" autocomplete="email" placeholder="you@example.com" required />
+                </div>
+              </div>
+
+              <div>
+                <label for="appPhone">Phone Number *</label>
+                <input id="appPhone" name="appPhone" type="tel" autocomplete="tel" placeholder="+44..." required />
+              </div>
+
+              <div>
+                <label for="appMessage">Message (optional)</label>
+                <textarea id="appMessage" name="appMessage" placeholder="Anything you'd like us to know — preferred role, hours, or a quick introduction"></textarea>
+              </div>
+
+              <div>
+                <label for="appCV">Upload CV *</label>
+                <input id="appCV" name="appCV" type="file" accept=".pdf,.doc,.docx" required />
+                <div class="helper">Accepted formats: PDF, DOC, DOCX (Max 8MB)</div>
+              </div>
+
+              <div class="form-checkbox">
+                <input id="appConsent" name="appConsent" type="checkbox" required />
+                <label for="appConsent">
+                  I consent to Aris Care storing my data for recruitment purposes *
+                </label>
+              </div>
+
+              <button class="btn primary" type="submit">Submit Application</button>
+              <div class="helper">* Required fields</div>
+            </form>
+          </div>
+        </section>
+
+        <footer>
+          <div class="card footer-card">
+            <div>© <span id="year"></span> Aris Care. All rights reserved.</div>
+            <div class="footer-actions">
+              <a class="btn" href="index.html">Home</a>
+              <a class="btn" href="services.html">Services</a>
+              <a class="btn" href="careers.html">Careers</a>
+              <a class="btn" href="index.html#contact">Contact</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Callback modal -->
+    <div class="backdrop" id="backdrop" aria-hidden="true">
+      <div class="card modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+          <div>
+            <div id="modalTitle" class="modal-title">Request a callback</div>
+            <div class="helper">We will call you back to discuss opportunities.</div>
+          </div>
+          <button class="xbtn" id="closeModal" type="button" aria-label="Close">×</button>
+        </div>
+
+        <div class="alert ok" id="cbOk" role="status">
+          <strong>Submitted.</strong> We will reach out soon.
+        </div>
+        <div class="alert bad" id="cbBad" role="alert">
+          <strong>Fix this:</strong> <span id="cbBadText"></span>
+        </div>
+
+        <form id="callbackForm" novalidate>
+          <div class="row">
+            <div>
+              <label for="cbName">Full name</label>
+              <input id="cbName" name="cbName" autocomplete="name" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="cbPhone">Phone</label>
+              <input id="cbPhone" name="cbPhone" autocomplete="tel" placeholder="+44..." required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="cbTime">Preferred time</label>
+              <select id="cbTime" name="cbTime">
+                <option value="">Select</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+              </select>
+            </div>
+            <div>
+              <label for="cbTopic">Reason</label>
+              <select id="cbTopic" name="cbTopic">
+                <option value="">Select</option>
+                <option>Careers enquiry</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn primary" type="submit">Request callback</button>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="./careers.js"></script>
+  </body>
+</html>
